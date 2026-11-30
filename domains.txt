@@ -12566,7 +12566,6 @@ analytics.getshogun.com
 analytics.gismart.xyz
 analytics.glance.inmobi.com
 analytics.global.sky.com
-analytics.google.com
 analytics.greenmountain.com
 analytics.greenmountainenergy.com
 analytics.harpercollins.com
@@ -12892,7 +12891,6 @@ android.codes-sources.com
 android.giveapp.jp
 android.larp.ccwu.cc
 android.public.astrsk.net
-android.unid.go.com
 android17.scriptmania.com
 androidads20.adcolony.com
 androidads21.adcolony.com
@@ -32053,7 +32051,6 @@ cdn.uaa.com
 cdn.uc.atwola.com
 cdn.udmserve.net
 cdn.undertone.com
-cdn.unid.go.com
 cdn.unityads.unity3d.com
 cdn.uprivaladserver.net
 cdn.uralesbian.com
@@ -75599,7 +75596,6 @@ ios.bugly.qq.com
 ios.larp.ccwu.cc
 ios.modernwar-game.com
 ios.sanvip.club
-ios.unid.go.com
 iosads24.adcolony.com
 iosalpha.onfluencer.net
 ioseens.shop
@@ -86206,7 +86202,6 @@ log.getdropbox.com
 log.giacngo.vn
 log.giaoduc.net.vn
 log.giaoducthoidai.vn
-log.go.com
 log.hemera.com.vn
 log.hitsteps.com
 log.ifood.tv
@@ -124672,7 +124667,6 @@ script.crazyegg.com
 script.crsspxl.com
 script.dotmetrics.net
 script.fixel.ai
-script.google.com
 script.hentaicdn.com
 script.hotjar.com
 script.leadboxer.com
@@ -143668,7 +143662,6 @@ treasurehuntersfanclub.com
 treasureislandtoys.co.uk
 treavelocity.com
 trecccalig.store
-tredir.go.com
 tredmora.digital
 tredomalin.com
 treecardgames.com
@@ -146588,7 +146581,6 @@ uniclub.lt
 unicorn.wereanimal.net
 unicorns.org.uk
 unicornsvisions.com
-unid.go.com
 unidentified-tf.github.io
 unidentifiedanalytics.web.app
 unidlrectpyementcloud.com
