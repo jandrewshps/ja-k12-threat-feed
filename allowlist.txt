@@ -58,3 +58,4 @@ tredir.go.com
 unid.go.com
 analytics.google.com
 script.google.com
+sites.google.com
