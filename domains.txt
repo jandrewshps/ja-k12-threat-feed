@@ -19549,7 +19549,6 @@ beaconmintorance.com
 beaconrenditave.com
 beaconridge.digital
 beacons.extremereach.io
-beacons.gvt2.com
 beacons.mediamelon.com
 beaconserver-ce-vpc0-1537565064.eu-west-1.elb.amazonaws.com
 beaconserver-ce-vpc0-1909323404.us-west-2.elb.amazonaws.com
