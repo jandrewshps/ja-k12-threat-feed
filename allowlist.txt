@@ -60,5 +60,5 @@ analytics.google.com
 script.google.com
 sites.google.com
 pbskids.org
-www.stockmarketgame.org
 stockmarketgame.org
+www.stockmarketgame.org
