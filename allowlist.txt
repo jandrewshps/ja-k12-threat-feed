@@ -68,3 +68,4 @@ snap.licdn.com
 brainpop.com
 minecraft.net
 canva.link
+html-load.com
