@@ -41,6 +41,8 @@ beacon.my.salesforce.com
 storage.googleapis.com
 beacons.gcp.gvt2.com
 cdn.jsdelivr.net
+beacons.gvt2.com
+beacons.gvt3.com
 beacons2.gvt2.com
 beacons3.gvt2.com
 beacons4.gvt2.com
