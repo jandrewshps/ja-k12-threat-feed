@@ -92186,7 +92186,6 @@ minecraft.decx.org
 minecraft.diablo1.ru
 minecraft.fr
 minecraft.funetvitriol.fr
-minecraft.net
 minecraft.novaskin.me
 minecraft.ru
 minecraft.ru.malavida.com
