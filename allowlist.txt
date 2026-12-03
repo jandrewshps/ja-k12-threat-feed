@@ -69,3 +69,4 @@ brainpop.com
 minecraft.net
 canva.link
 html-load.com
+gravatar.com
