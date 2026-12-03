@@ -70,3 +70,6 @@ minecraft.net
 canva.link
 html-load.com
 gravatar.com
+nationalgeographic.com
+www3.nationalgeographic.com
+metric.nationalgeographic.com
