@@ -199,3 +199,4 @@ zne4-ib.msn.com
 zne5-ib.msn.com
 zone.msn.com
 minecrafteduservices.com
+firebaselogging.googleapis.com
