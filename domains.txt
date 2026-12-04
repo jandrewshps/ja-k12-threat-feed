@@ -9055,7 +9055,6 @@ advertica-cdn.com
 adverticum.com
 adverticum.net
 advertipros.com
-advertise.bingads.microsoft.com
 advertise.com
 advertise.ldplayer.net
 advertiseireland.com
@@ -21545,7 +21544,6 @@ bindfast.com
 binessimsrevue.de
 bing.allisons.org
 bing6.primeent.in
-bingads.microsoft.com
 bingarusa.com
 bingato.com
 bingbong.medicalscience.academy
@@ -28180,7 +28178,6 @@ browser-http-intake.logs.datadoghq.eu
 browser-intake-datadoghq.com
 browser-tools.systems
 browser.lol
-browser.pipe.aria.microsoft.com
 browseraccelerator.com
 browserarcade.com
 browsergame.miramagia.fr
@@ -93190,7 +93187,6 @@ mobile.mfcimg.com
 mobile.mng-ads.com
 mobile.novanet.vn
 mobile.parkandpay-ca.com
-mobile.pipe.aria.microsoft.com
 mobile.pornhub.com
 mobile.scale-shop.ru
 mobile.smartadserver.com
@@ -120227,7 +120223,6 @@ reporting.tutelatechnologies.com
 reports-api.oncustomer.asia
 reports.extreme-dm.com
 reports.ubimo.com
-reports.wes.df.telemetry.microsoft.com
 repostuj.push-ad.com
 represcrof.store
 reproduction-des-huppes.fr
@@ -131957,7 +131952,6 @@ sqex-bridge.jp
 sqexm.com
 sqlnetcat.com
 sqlservercentral.us.intellitxt.com
-sqm.telemetry.microsoft.com
 sqpfyesz8f.bucket-ported.workers.dev
 squad.com.mx
 squadbustersfrance.com
@@ -133366,7 +133360,6 @@ statsd-wc.hwtool.net
 statserv.net
 statsf-tm.everesttech.net
 statsf.tubemogul.com
-statsfe2.ws.microsoft.com
 statsie.com
 statsloterij.nederlandseloterij.nl
 statsp.fpop.net
@@ -136711,7 +136704,6 @@ targad.de
 targem.ru
 target.cm
 target.e-generator.com
-target.microsoft.com
 target.smi2.net
 target2sell.com
 target33.8m.com
@@ -137860,7 +137852,6 @@ telechargerjeuxpc.co
 telechargerunevideo.com
 telecineplay.com.br
 telecom-info.com
-telecommand.telemetry.microsoft.com
 telecsurge.store
 telectoryx.help
 telectoryx.luxe
@@ -147060,7 +147051,6 @@ v1.phimsex3x.cc
 v1.sexwao.com
 v1.viayonetici.com
 v102.erome.com
-v10c.events.data.microsoft.com
 v111w.com
 v11cdn.collegerulesvideos.com
 v121w.com
@@ -153216,7 +153206,6 @@ waterston.net
 waterstudio.fr
 waterten.com
 watsfic.uwaterloo.ca
-watson.telemetry.microsoft.com
 wau.tynt.com
 waudeesestew.com
 waust.at
@@ -153464,7 +153453,6 @@ web.sunwin.pro
 web.survey-poll.com
 web.topzo.com
 web.unltd.info
-web.vortex.data.microsoft.com
 web.vpnproxy.asia
 web.win79.eco
 web.win79.moi
@@ -153980,7 +153968,6 @@ wertbot.com
 wertmehrkeit.com
 wertmere.space
 werxwer.pl
-wes.df.telemetry.microsoft.com
 wesnoth.org
 west-coast.wales
 west-games.com
@@ -198920,13 +198907,11 @@ xbooru.com
 xbox-emulation.co.uk
 xbox-gamer.net
 xbox-global.ifs.windows.com
-xbox-guide-public.rec.mp.microsoft.com
 xbox-ms-store-debug.com
 xbox-now.com
 xbox-scene.com
 xbox.com
 xbox.ign.us.intellitxt.com
-xbox.ipv6.microsoft.com
 xbox360.ign.us.intellitxt.com
 xbox360achievements.org
 xbox360emulator.com
