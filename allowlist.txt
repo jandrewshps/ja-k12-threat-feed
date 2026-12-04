@@ -393,3 +393,4 @@ web.vortex.data.microsoft.com
 wes.df.telemetry.microsoft.com
 xbox-guide-public.rec.mp.microsoft.com
 xbox.ipv6.microsoft.com
+minecraft-services.net
