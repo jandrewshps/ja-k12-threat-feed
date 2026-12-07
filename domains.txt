@@ -115957,7 +115957,6 @@ prodevalune.shop
 prodialoglvpn.tk
 prodialoglvpns.tk
 prodigi.lk
-prodigygame.com
 prodigygamers.com
 product-cdn.liftoff-creatives.io
 product-reviews.uk.intellitxt.com
@@ -137912,7 +137911,6 @@ telemetry.dropbox.com
 telemetry.firstpartyapps.oaspapps.com
 telemetry.goodlifefitness.com
 telemetry.larp.ccwu.cc
-telemetry.malwarebytes.com
 telemetry.sdk.inmobi.cn
 telemetry.sdk.inmobi.com
 telemetry.servers.getgo.com
