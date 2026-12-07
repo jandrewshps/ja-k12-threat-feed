@@ -395,3 +395,5 @@ xbox-guide-public.rec.mp.microsoft.com
 xbox.ipv6.microsoft.com
 minecraft-services.net
 prodigygame.com
+legacy-telemetry.malwarebytes.com
+telemetry.malwarebytes.com
