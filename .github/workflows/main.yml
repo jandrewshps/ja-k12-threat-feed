@@ -24,7 +24,7 @@ jobs:
           curl -fsSL https://raw.githubusercontent.com/yourworstnightmare1/proxy-list/main/links.txt >> raw_proxies_games.txt || true
           curl -fsSL https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/refs/heads/main/Domain_list_raw.txt >> raw_proxies_games.txt || true
           # Add future proxy/game raw URLs below using >> raw_proxies_games.txt || true
-
+          curl -fsSL curl -fsSL https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro-onlydomains.txt >> raw_proxies_games.txt || true
           # Download and extract Toulouse Tarballs (Games and VPNs) into Feed 1
           mkdir -p ut1_tmp
           curl -fsSL -o ut1_tmp/games.tar.gz https://dsi.ut-capitole.fr/blacklists/download/games.tar.gz || true
