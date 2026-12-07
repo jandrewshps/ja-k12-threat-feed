@@ -10,63 +10,74 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
-      - name: Download and clean lists
+      - name: Download, clean, and split lists
         run: |
-          # 1. Create or clear the raw.txt file safely
-          : > raw.txt
-
-          # 2. Download the verified K-12 proxy list 
-          curl -fsSL https://raw.githubusercontent.com/yourworstnightmare1/proxy-list/main/links.txt >> raw.txt || true
+          # 1. Initialize temporary raw files
+          : > raw_proxies_games.txt
+          : > raw_adult_gambling.txt
 
           # ==============================================================================
-          # (Optional) Add more raw URLs in the future by uncommenting and editing below:
-          # curl -fsSL https://raw.githubusercontent.com/Example/Repo/main/list.txt >> raw.txt || true
-          # curl -fsSL https://example.com/another-proxy-list.txt >> raw.txt || true
-           curl -fsSL https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-porn/hosts >> raw.txt || true
-           curl -fsSL https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/refs/heads/main/Domain_list_raw.txt >> raw.txt || true
-          # curl -fsSL https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/pro-onlydomains.txt >> raw.txt || true
-          # curl -fsSL https://raw.githubusercontent.com/romainmarcoux/malicious-domains/refs/heads/main/full-domains-aa.txt >> raw.txt || true
+          # FEED 1 SOURCES: Proxies, VPNs, and Games -> proxies_games.txt
           # ==============================================================================
+          curl -fsSL https://raw.githubusercontent.com/yourworstnightmare1/proxy-list/main/links.txt >> raw_proxies_games.txt || true
+          curl -fsSL https://raw.githubusercontent.com/Mafraysse/AdGuard_GameList-Filter/refs/heads/main/Domain_list_raw.txt >> raw_proxies_games.txt || true
+          # Add future proxy/game raw URLs below using >> raw_proxies_games.txt || true
 
-          # 3. Download and extract Toulouse Tarballs (Games and VPNs)
+          # Download and extract Toulouse Tarballs (Games and VPNs) into Feed 1
           mkdir -p ut1_tmp
-          
           curl -fsSL -o ut1_tmp/games.tar.gz https://dsi.ut-capitole.fr/blacklists/download/games.tar.gz || true
           curl -fsSL -o ut1_tmp/vpn.tar.gz https://dsi.ut-capitole.fr/blacklists/download/vpn.tar.gz || true
-          
+
           if [ -f ut1_tmp/games.tar.gz ]; then
             tar -xzf ut1_tmp/games.tar.gz -C ut1_tmp/ games/domains
-            cat ut1_tmp/games/domains >> raw.txt
+            cat ut1_tmp/games/domains >> raw_proxies_games.txt
           fi
-          
+
           if [ -f ut1_tmp/vpn.tar.gz ]; then
             tar -xzf ut1_tmp/vpn.tar.gz -C ut1_tmp/ vpn/domains
-            cat ut1_tmp/vpn/domains >> raw.txt
+            cat ut1_tmp/vpn/domains >> raw_proxies_games.txt
           fi
-
           rm -rf ut1_tmp
 
-          # 4. Clean the text and format it for the FortiGate
-          # Create an empty allowlist if one doesn't exist so the script doesn't fail
-          touch allowlist.txt
+          # ==============================================================================
+          # FEED 2 SOURCES: Adult and Gambling -> adult_gambling.txt
+          # ==============================================================================
+          curl -fsSL https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-porn/hosts >> raw_adult_gambling.txt || true
+          # Add future adult/gambling/adblock raw URLs below using >> raw_adult_gambling.txt || true
 
-          grep -vE '^#|^$' raw.txt | \
-          sed -E 's/^(0\.0\.0\.0|127\.0\.0\.1)[[:space:]]+//' | \
-          sed 's|https\?://||' | \
-          sed 's|/.*||' | \
-          cut -d: -f1 | \
-          tr -d '\r' | \
-          grep -E '^[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$' | \
-          grep -vxFf allowlist.txt | \
-          sort -u > domains.txt
-          
-          rm raw.txt
+          # ==============================================================================
+          # 2. Prepare Allowlist & Clean/Deduplicate Both Feeds
+          # ==============================================================================
+          touch allowlist.txt
+          grep -vE '^#|^$' allowlist.txt | tr -d '\r' | tr '[:upper:]' '[:lower:]' | LC_ALL=C sort -u > clean_allowlist.txt
+
+          clean_list() {
+            grep -vE '^#|^$' "$1" | \
+            sed -E 's/^(0\.0\.0\.0|127\.0\.0\.1)[[:space:]]+//' | \
+            sed 's|https\?://||' | \
+            sed 's|/.*||' | \
+            cut -d: -f1 | \
+            tr -d '\r' | \
+            tr '[:upper:]' '[:lower:]' | \
+            grep -E '^[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$' | \
+            LC_ALL=C sort -u | \
+            LC_ALL=C comm -23 - clean_allowlist.txt
+          }
+
+          # Generate Feed 1 (allowlist removed)
+          clean_list raw_proxies_games.txt > proxies_games.txt
+
+          # Generate Feed 2 (allowlist removed AND any domain already in proxies_games.txt removed)
+          clean_list raw_adult_gambling.txt | LC_ALL=C comm -23 - proxies_games.txt > adult_gambling.txt
+
+          # Clean up temporary files
+          rm -f raw_proxies_games.txt raw_adult_gambling.txt clean_allowlist.txt
 
       - name: Commit and push changes
         run: |
           git config --global user.name "GitHub Action Bot"
           git config --global user.email "action@github.com"
-          git add domains.txt
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update domain lists with UT1" && git push)
+          git add proxies_games.txt adult_gambling.txt
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update split domain lists" && git push)
