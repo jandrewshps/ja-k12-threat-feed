@@ -399,3 +399,4 @@ legacy-telemetry.malwarebytes.com
 telemetry.malwarebytes.com
 looker.com
 unpkg.com
+esm.sh
