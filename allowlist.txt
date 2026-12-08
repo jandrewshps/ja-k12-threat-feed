@@ -398,3 +398,4 @@ prodigygame.com
 legacy-telemetry.malwarebytes.com
 telemetry.malwarebytes.com
 looker.com
+unpkg.com
