@@ -397,3 +397,4 @@ minecraft-services.net
 prodigygame.com
 legacy-telemetry.malwarebytes.com
 telemetry.malwarebytes.com
+looker.com
