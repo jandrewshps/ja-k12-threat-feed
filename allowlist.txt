@@ -403,3 +403,5 @@ esm.sh
 purposegames.com
 default.exp-tas.com
 geo2.adobe.com
+gvt2.com
+gvt3.com
