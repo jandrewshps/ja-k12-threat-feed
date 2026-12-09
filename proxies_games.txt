@@ -112160,7 +112160,6 @@ geo.wdgtsrc.com
 geo.xcel.io
 geo.yahoo.com
 geo1-dgt-cdc2-mfasapwc.net.mydays.de
-geo2.adobe.com
 geoaddicted.net
 geoadnxs.com
 geoadserver.com
@@ -119370,8 +119369,6 @@ gvsbtyngvsmoe.online
 gvsevgkqvgixo.site
 gvszsbtolzipu.site
 gvt2-cn.com
-gvt2.com
-gvt3.com
 gvtnqigii5.data.adobedc.net
 gvvoeqokbsewm.space
 gvwjiasjlk.com
