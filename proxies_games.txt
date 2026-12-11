@@ -175603,7 +175603,6 @@ notificationbyfacebook.firebaseapp.com
 notificationbyfacebook.web.app
 notifications-lucky-cake-eastcloud67.fresfst.workers.dev
 notifications.dubsado.com
-notifications.googleapis.com
 notifications.ltd
 notifications.viafoura.co
 notifications.website
