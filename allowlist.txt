@@ -406,3 +406,4 @@ geo2.adobe.com
 gvt2.com
 gvt3.com
 notifications.googleapis.com
+nhl.com
