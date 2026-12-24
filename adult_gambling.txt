@@ -3671,7 +3671,6 @@ ad.imediaaudiences.com
 ad.insight.a-i-ad.com
 ad.insightexpress.com
 ad.insightexpressai.com
-ad.inter-edu.com
 ad.ipredictive.com
 ad.jamba.net
 ad.jamster.ca
@@ -5040,7 +5039,6 @@ ads.veoh.com
 ads.verticalscope.com
 ads.videoadex.com
 ads.videoadvertising.com
-ads.videofen.com
 ads.videohub.tv
 ads.videosz.com
 ads.vidoomy.com
@@ -8940,6 +8938,7 @@ analytics.prx.org
 analytics.qlook.net
 analytics.rayjump.com
 analytics.reliant.com
+analytics.rogersmedia.com
 analytics.safelinking.net
 analytics.salmonads.com
 analytics.seattleclouds.com
@@ -10502,7 +10501,6 @@ applives.top
 appliveshow.com
 appload.ingest.crittercism.com
 applovin-europe-rtb.liftoff.io
-applovin.com.edgekey.net
 applovin2-asia-imp.aarki.net
 applovinres.edgekey.net
 apply-for-sex.com
@@ -12101,6 +12099,7 @@ aukcja-74352988.cfd
 aukcja-74362511.cfd
 aukcja-74362568.cfd
 aukcja-74362957.cfd
+aukcja-74526142.cfd
 aukcja-74529681.cfd
 aukcja-74558784.cfd
 aukcja-74638521.cfd
@@ -12112,6 +12111,7 @@ aukcja-75238341.cfd
 aukcja-75421078.cfd
 aukcja-7632421512.cfd
 aukcja-76431861.cfd
+aukcja-78415762.cfd
 aukcja-78435362.cfd
 aukcja-78451274.cfd
 aukcja-784517586.cfd
@@ -25043,6 +25043,7 @@ creativitynodeix-system.com
 creativlonk.fr
 creators.deepfake.com
 creators.sex.com
+creaznf.bond
 creaznf.hair
 creaznf.skin
 creazns.skin
@@ -28938,7 +28939,6 @@ dlvr.readserver.net
 dlweazdw.processonline.online
 dm-ph.rdtcdn.com
 dm.demdex.net
-dm.isnssdk.com
 dm.mlstat.com
 dm.rdtcdn.com
 dm.travelocity.com
@@ -31080,6 +31080,7 @@ efbet.com
 efcad85fded269f462c434c4c5f84654a17d4a77.cws.conviva.com
 efdac1e1-cloud.perfectgirls.net
 efdsf.w12q2e.pics
+efeamip.top
 efenix.cz
 effectivespeech.net
 effexor-xr.1.p2l.info
@@ -32553,6 +32554,7 @@ erste.log-in.my
 erstegroupholding.112.2o7.net
 ersties.com
 erstzgv.bond
+erstzwd.bond
 erstzwd.cfd
 erstzwd.sbs
 erstzws.cfd
@@ -33370,6 +33372,7 @@ evt.undertone.com
 evtubescms.phncdn.com
 evtvpaid.bfmio.com
 evwr.hitbox.com
+evxzvrc.bond
 evyy.net
 evzxcry.bond
 evzxtrn.eu.cc
@@ -35909,6 +35912,7 @@ flujocapital.digital
 flumecasino.com
 fluorsuper.store
 fluoxetine.1.p2l.info
+flury-ycpi.gycpi.b.yahoodns.net
 fluss-finthor.click
 flusso-valutezza.shop
 flussovaltexis.click
@@ -41669,7 +41673,6 @@ h3x6p8m.pics
 h4.helenrosi.com
 h4y8t2.lat
 h5.helenrosi.com
-h5.isnssdk.com
 h5.kmbb70.com
 h51.live
 h6.helenrosi.com
@@ -41868,6 +41871,7 @@ halysagnel.store
 halysoutth.store
 hamadryadebonyy.shop
 hamalibg.biz
+hamburgerblatt.live
 hammerai.com
 hammerboys.tv
 hammerboysxxx.com
@@ -44215,7 +44219,6 @@ hotanalxxx.com
 hotandtatted.com
 hotanimalporn.com
 hotanimaltube.top
-hotapi-va.isnssdk.com
 hotarabchat.com
 hotasianfever.fun
 hotasianfucking.com
@@ -45385,7 +45388,6 @@ i.image-ad.jp
 i.imagepost.com
 i.imedia.cz
 i.ipromote.com
-i.isnssdk.com
 i.jizzberry.com
 i.jsrdn.com
 i.kazahskoe-porno.ru
@@ -45475,7 +45477,6 @@ i111.fastpic.org
 i111.fastpic.ru
 i112.fastpic.ru
 i114.fastpic.ru
-i16-tb.isnssdk.com
 i18.xxx
 i18girls.com
 i1vj9d.noravelixtra.online
@@ -45848,7 +45849,6 @@ icetcc.com
 icetranny.com
 icfcdn.com
 ichan.org
-ichannel.isnssdk.com
 ichef.us.intellitxt.com
 ichiav.com
 ichigocandy.com
@@ -46693,7 +46693,6 @@ imake.porn
 iman-pl.com
 imap.dpsl.net
 imap.online.fr
-imapi-sg.isnssdk.com
 imarker.com
 imartykul2345232.sbs
 imbalarsa.com
@@ -53527,6 +53526,7 @@ kaotic.com
 kapeto.de
 kapiryve.store
 kapistron.org
+kapital-one.pro
 kapitalfurt.click
 kapitalprzyszlosci.com
 kapitalraumix.shop
@@ -57120,7 +57120,6 @@ log-ingestion-eu.samsungacr.com
 log-ingestion.samsungacr.com
 log-mekongasean.epicdn.me
 log-sggp.zadn.vn
-log-tb.isnssdk.com
 log-thanhnien.epicdn.me
 log-thanhnien.zadn.vn
 log-thuonggiaonline.epicdn.me
@@ -57145,7 +57144,6 @@ log.ficool.com
 log.gds.mmstat.com
 log.hitsteps.com
 log.intellimize.co
-log.isnssdk.com
 log.lavanetwork.net
 log.leadboxer.com
 log.lemonpi.io
@@ -59425,6 +59423,7 @@ massagetannoi24h.com
 massageviet.net
 massagex.org
 masseurporn.com
+massicot-mullion.shop
 massifinvestalieuk.com
 massivecams.tv
 mastasia.com
@@ -62428,7 +62427,6 @@ momzr.com
 mon-conertisseur.fr
 mon-yesmessenger.com
 mon.adx.vn
-mon.isnssdk.com
 monacoaces.com
 monarcarentivo.store
 monarchy.nl
@@ -64191,6 +64189,7 @@ nakedebonybabes.com
 nakedebonybeauties.com
 nakederotica.net
 nakedfilth.com
+nakedfreeteens.com
 nakedgaybear.com
 nakedgaypics.com
 nakedgirl.co
@@ -64397,6 +64396,7 @@ napisex.hu
 napiszex.com
 napiszex.hu
 napitrend.blogspot.hu
+napl.pl
 naplo-extra.com
 napoleonxplatform.digital
 naporost.pl
@@ -64974,7 +64974,6 @@ newbrowse.livehelper.com
 newbrporno.biz
 newbrporno.org
 newcarnet.uk.intellitxt.com
-newclick.com
 newclk.com
 newcooltube.com
 newcracks.net
@@ -69088,7 +69087,6 @@ opeb.dreamlogictech.surf
 opecmo-02998543.pages.dev
 open.adview.cn
 open.inc2.igexin.com
-open.isnssdk.com
 open.phone.igexin.com
 open.talk.igexin.com
 open32.shop
@@ -69443,6 +69441,7 @@ ortriva.com
 ortyaacdawrg.shop
 orussetlafyp.pro
 orvaneldisyt.info
+orvbnsz.bond
 orvendazuro.shop
 orveniqa.click
 orveniqa.online
@@ -69453,6 +69452,7 @@ orvexilo-gpt.com
 orvixent.cfd
 orvixent.online
 orvnstf.bond
+orvnstx.bond
 orvnstx.cyou
 orvnstx.icu
 orvnstz.bond
@@ -71128,7 +71128,6 @@ panel.kaprila.com
 panel.moat.com
 paneles.impresionesweb.com
 panelist.placed.com
-pangolin16.isnssdk.com
 paniezukrainy.pl
 panimi.fr
 panochasyculos.com
@@ -72832,6 +72831,8 @@ pilierrendange.shop
 pilkanozna.yolasite.com
 pilkarskikup.com
 pillar-equitora.cloud
+pillar-mintblock.live
+pillar-mintblock.pro
 pillar-yielode.net
 pillar-yielode.org
 pillaranlagholm.space
@@ -83323,6 +83324,7 @@ ruzvadoai.sbs
 rv-gateway.supersonicads.com
 rv.adcpx.v1.de.eusem.adaos-ads.net
 rverangli.store
+rvntzkr.bond
 rw.yieldmo.com
 rw8800.com
 rw8mwo.sbs
@@ -87228,6 +87230,7 @@ sgroldinto.store
 sgs001.adtech.fr
 sgs001.adtech.us
 sguardorendione.digital
+sgwfbctxfkmxv.shop
 sh-cdn.com
 sh-cdn.younetmedia.com
 sh-staging-cdn.younetmedia.com
@@ -91231,7 +91234,6 @@ stickamvids.net
 sticker.yadro.ru
 sticker18.com
 stickyadstv.com.akadns.net
-stickyadstv.com.edgekey.net
 stickysexcomix.com
 stickywebcams.com
 stickyzooworld.com
@@ -91951,7 +91953,6 @@ sur.xxx-lesbos.cc
 sur.xxxalarabi.com
 surat.wowporn.media
 sure168.asia
-sureads.com
 surebaby.us.intellitxt.com
 surebbs.ranks1.apserver.net
 surepathpro.shop
@@ -92875,7 +92876,6 @@ taboojapantube.com
 taboojizz.com
 taboola-d.openx.net
 taboola-supply-partners.tremorhub.com
-taboola.com.edgekey.net
 taboolesbiantube.com
 taboomale.com
 taboomodels.pro
@@ -95990,8 +95990,6 @@ tnaflix.yachts
 tnaflixporn.net
 tnaflixsex.info
 tnastatic.com
-tnc16-alisg.isnssdk.com
-tnc16-useast1a.isnssdk.com
 tne.zorox.sex
 tnews.day
 tnkexchange.com
@@ -104539,7 +104537,6 @@ vulva.booru.org
 vulzeauia.net
 vumon-visionpro-com.pages.dev
 vunehe.top
-vungle.com.edgekey.net
 vungtrom.xyz
 vungtromtv.blog
 vuramarketglobal.click
@@ -105125,6 +105122,7 @@ we1win5.com
 we1win6.com
 we1win7.com
 we1wingame.com
+wealth-bridgegpt.click
 wealthanceai.cfd
 wealthanceai.shop
 wealthargent.shop
